@@ -18,7 +18,7 @@ addLayer("p", {
     baseResource: "Points", // Base resource name
     baseAmount() { return player.points }, // Get current base resource amount
     type: "normal", // Type: normal resource layer
-    exponent: 0.1, // Prestige currency exponent
+    exponent: 120.80, // Prestige currency exponent
     gainMult() { // Multiplier for main currency
         mult = new Decimal(1)
         if(hasUpgrade("p",22)) mult = mult.mul(new Decimal(3.3333).pow(hasMilestone("a",2) && hasUpgrade("p",23) ? 10 : 1))
